@@ -3,7 +3,6 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/rodriguez-joshua"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=DataJoshua&style=for-the-badge&color=CC342D&label=Profile+views" alt="Profile views"/>
 </p>
 
 ---
