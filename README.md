@@ -85,26 +85,6 @@ I'm a full-stack engineer who likes owning a feature end to end — from the dat
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| 🧠 [**LLMChain-OpenAI**](https://github.com/DataJoshua/LLMChain-OpenAI) | RAG app: upload PDFs, embed them into a Qdrant vector store and chat with your documents through an LLM chain | Rails, LangChain.rb, OpenAI, Qdrant, JWT, Hotwire |
-| 📝 [**quizz**](https://github.com/DataJoshua/quizz) | Full-stack quiz platform where teachers create quizzes and students solve them, with roles & permissions | Rails, Hotwire, Tailwind, Sidekiq, Redis, ActionPolicy, Rolify, Pagy |
-| 💬 [**wp-communities-finder**](https://github.com/DataJoshua/wp-communities-finder) | Directory where people publish and search WhatsApp communities, with a JSON API and filtering | Rails, Ransack, JWT, Serializers, RSpec, FactoryBot |
-| 🐾 [**Pet-project**](https://github.com/DataJoshua/Pet-project) | Full-featured Rails app with authentication, roles, background jobs, spreadsheet exports and CI linting | Rails, Devise, Sidekiq, ActionPolicy, RuboCop, GitHub Actions |
-| 💼 [**Portfolio**](https://github.com/DataJoshua/Portfolio) | My developer portfolio with animations and Supabase-backed auth | React, TypeScript, Tailwind, Framer Motion, Supabase |
-| 🎨 [**image-generator-AI**](https://github.com/DataJoshua/image-generator-AI) | Text-to-image generator powered by the OpenAI API | JavaScript, OpenAI API |
-| 🌱 [**SpringApp**](https://github.com/DataJoshua/SpringApp) | Spring Boot web app with JPA persistence and Spring Security | Java, Spring Boot, JPA, PostgreSQL, Lombok |
-| ⛏️ [**Minecraft-js**](https://github.com/DataJoshua/Minecraft-js) | A browser-based block-building experiment | JavaScript, HTML, CSS |
-
-<p align="center">
-  <a href="https://github.com/DataJoshua/LLMChain-OpenAI"><img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=DataJoshua&repo=LLMChain-OpenAI&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/DataJoshua/quizz"><img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=DataJoshua&repo=quizz&theme=tokyonight&hide_border=true" /></a>
-</p>
-
----
-
 ## 🧩 How I Like to Build Rails Apps
 
 ```ruby
